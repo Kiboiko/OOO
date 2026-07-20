@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LogiTrend Solutions — B2B-аналитика для e-commerce и ритейла. Снижаем затраты на логистику на 20% с помощью данных." />
+  <title>LogiTrend Solutions — Превращаем хаос данных в бизнес-решения</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Cpath d='M22 68 L42 44 L58 58 L78 30' fill='none' stroke='%2338bdf8' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='78' cy='30' r='7' fill='%2334d399'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="brand" aria-label="LogiTrend Solutions">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="34" height="34">
+            <rect width="100" height="100" rx="24" fill="#0b1220"/>
+            <path d="M20 70 L42 44 L58 58 L80 28" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="80" cy="28" r="7" fill="#34d399"/>
+          </svg>
+        </span>
+        <span class="brand-text">LogiTrend<span class="brand-accent"> Solutions</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#about">О компании</a></li>
+        <li><a href="#cases">Кейсы</a></li>
+        <li><a href="#stack">Технологии</a></li>
+        <li><a href="#team">Команда</a></li>
+        <li><a href="#contacts" class="nav-cta">Связаться</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <canvas id="supply-map" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge">B2B-консалтинг • Data Analytics</div>
+        <h1 class="hero-title">
+          Превращаем <span class="grad">хаос данных</span><br />в бизнес-решения
+        </h1>
+        <p class="hero-sub">
+          Мы внедряем продвинутую аналитику в ритейл. Снижаем затраты на логистику
+          на <strong>20%</strong> с помощью данных, прогнозируем спрос и удерживаем клиентов.
+        </p>
+        <div class="hero-actions">
+          <a href="#cases" class="btn btn-primary">Посмотреть наши кейсы</a>
+          <a href="#contacts" class="btn btn-ghost">Обсудить проект</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num" data-count="20" data-suffix="%">0</div>
+            <div class="stat-label">снижение затрат на логистику</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="15" data-suffix="%">0</div>
+            <div class="stat-label">меньше списаний на складах</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="3" data-suffix="×">0</div>
+            <div class="stat-label">быстрее принятие решений</div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз">↓</a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <div class="section-tag">О нас</div>
+          <h2 class="section-title">Команда, которая говорит на языке данных и бизнеса</h2>
+          <p>
+            <strong>LogiTrend Solutions</strong> — это команда дата-инженеров, аналитиков
+            и продуктологов. На рынке <strong>с 2022 года</strong>. Мы помогаем крупным
+            интернет-магазинам и ритейл-сетям оптимизировать логистику, предсказывать
+            спрос и снижать отток клиентов.
+          </p>
+          <p>
+            Наш подход прост: сначала данные и метрики, затем — модели и дашборды,
+            и только потом решения, которые действительно влияют на прибыль.
+          </p>
+          <ul class="about-list">
+            <li>Прогнозирование спроса и управление запасами</li>
+            <li>BI-дашборды и автоматизация отчётности</li>
+            <li>ML-модели оттока и сегментации клиентов</li>
+            <li>Построение витрин данных и ETL-процессов</li>
+          </ul>
+        </div>
+        <div class="about-cards">
+          <div class="mini-card reveal">
+            <div class="mini-num">2022</div>
+            <div class="mini-label">год основания</div>
+          </div>
+          <div class="mini-card reveal">
+            <div class="mini-num">30+</div>
+            <div class="mini-label">аналитических проектов</div>
+          </div>
+          <div class="mini-card reveal">
+            <div class="mini-num">12</div>
+            <div class="mini-label">клиентов в e-commerce</div>
+          </div>
+          <div class="mini-card reveal">
+            <div class="mini-num">99.9%</div>
+            <div class="mini-label">аптайм пайплайнов</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-tag center">Стек технологий</div>
+        <h2 class="section-title center">Инструменты, на которых мы строим аналитику</h2>
+        <div class="stack-grid">
+          <div class="stack-item reveal">
+            <div class="stack-ico">🐘</div>
+            <div class="stack-name">SQL</div>
+            <div class="stack-desc">PostgreSQL</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-ico">🐍</div>
+            <div class="stack-name">Python</div>
+            <div class="stack-desc">Pandas · NumPy · Scikit-learn</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-ico">📊</div>
+            <div class="stack-name">BI</div>
+            <div class="stack-desc">Tableau · Power BI</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-ico">🌀</div>
+            <div class="stack-name">Airflow</div>
+            <div class="stack-desc">Оркестрация ETL</div>
+          </div>
+          <div class="stack-item reveal">
+            <div class="stack-ico">⚡</div>
+            <div class="stack-name">ClickHouse</div>
+            <div class="stack-desc">Аналитическое хранилище</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASES ================= -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-tag center">Наши проекты</div>
+        <h2 class="section-title center">Кейсы, где данные принесли деньги</h2>
+        <p class="section-lead center">
+          Реальные задачи из ритейла и e-commerce — от постановки проблемы до измеримого результата.
+        </p>
+
+        <div class="cases">
+          <!-- Case 1 -->
+          <article class="case reveal">
+            <div class="case-head">
+              <span class="case-index">Кейс 01</span>
+              <span class="case-tag">Прогнозирование спроса</span>
+            </div>
+            <h3 class="case-title">Оптимизация товарных запасов для сети супермаркетов</h3>
+            <div class="case-body">
+              <div class="case-row">
+                <div class="case-k">Задача</div>
+                <div class="case-v">Уменьшить порчу и списание скоропортящихся продуктов на складах сети.</div>
+              </div>
+              <div class="case-row">
+                <div class="case-k">Решение</div>
+                <div class="case-v">Построена модель прогнозирования спроса на Python (Scikit-learn) с учётом сезонности и промо-акций.</div>
+              </div>
+              <div class="case-row">
+                <div class="case-k">Результат</div>
+                <div class="case-v result">Списание товаров снизилось на <strong>15%</strong>.</div>
+              </div>
+            </div>
+            <div class="case-chips">
+              <span>Python</span><span>Scikit-learn</span><span>PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="case reveal">
+            <div class="case-head">
+              <span class="case-index">Кейс 02</span>
+              <span class="case-tag">BI · Дашборды</span>
+            </div>
+            <h3 class="case-title">Интерактивный дашборд для отслеживания KPI доставки</h3>
+            <div class="case-body">
+              <div class="case-row">
+                <div class="case-k">Задача</div>
+                <div class="case-v">Руководство тратило много времени на сбор ручных отчётов по доставке.</div>
+              </div>
+              <div class="case-row">
+                <div class="case-k">Решение</div>
+                <div class="case-v">Создан BI-дашборд в Tableau, обновляющийся в реальном времени через Airflow.</div>
+              </div>
+              <div class="case-row">
+                <div class="case-k">Результат</div>
+                <div class="case-v result">Время на принятие решений сократилось в <strong>3 раза</strong>.</div>
+              </div>
+            </div>
+            <div class="case-chips">
+              <span>Tableau</span><span>Airflow</span><span>ClickHouse</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM ================= -->
+    <section class="section section-alt" id="team">
+      <div class="container">
+        <div class="section-tag center">Команда</div>
+        <h2 class="section-title center">Люди за цифрами</h2>
+        <p class="section-lead center">
+          Небольшая, но сильная команда, которая закрывает весь путь данных — от источника до инсайта.
+        </p>
+
+        <div class="team-grid">
+          <!-- Твоя карточка -->
+          <article class="member member-lead reveal">
+            <div class="member-photo" data-initials="ВЫ" style="--hue:200"></div>
+            <div class="member-info">
+              <h3 class="member-name">[Ваше Имя]</h3>
+              <div class="member-role">Lead / Senior Data Analyst</div>
+              <p class="member-bio">
+                Отвечал за разработку архитектуры дашбордов, построение витрин данных
+                и поиск инсайтов для ключевых клиентов компании.
+              </p>
+            </div>
+          </article>
+
+          <article class="member reveal">
+            <div class="member-photo" data-initials="АК" style="--hue:160"></div>
+            <div class="member-info">
+              <h3 class="member-name">Анна Ковалёва</h3>
+              <div class="member-role">Data Engineer</div>
+              <p class="member-bio">Строит и поддерживает ETL-пайплайны на Airflow и ClickHouse.</p>
+            </div>
+          </article>
+
+          <article class="member reveal">
+            <div class="member-photo" data-initials="ДС" style="--hue:270"></div>
+            <div class="member-info">
+              <h3 class="member-name">Дмитрий Соколов</h3>
+              <div class="member-role">ML Engineer</div>
+              <p class="member-bio">Разрабатывает модели прогнозирования спроса и оттока клиентов.</p>
+            </div>
+          </article>
+
+          <article class="member reveal">
+            <div class="member-photo" data-initials="МЛ" style="--hue:20"></div>
+            <div class="member-info">
+              <h3 class="member-name">Мария Логинова</h3>
+              <div class="member-role">Product Analyst</div>
+              <p class="member-bio">Связывает метрики продукта с бизнес-целями клиентов.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" id="contacts">
+      <div class="container cta-inner reveal">
+        <h2 class="section-title center">Есть данные, но нет решений?</h2>
+        <p class="section-lead center">
+          Расскажите о задаче — покажем, как превратить её в измеримый результат.
+        </p>
+        <a href="mailto:kirboy2013@gmail.com" class="btn btn-primary btn-lg">Написать нам</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 100 100" width="30" height="30">
+              <rect width="100" height="100" rx="24" fill="#0b1220"/>
+              <path d="M20 70 L42 44 L58 58 L80 28" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="80" cy="28" r="7" fill="#34d399"/>
+            </svg>
+          </span>
+          <span class="brand-text">LogiTrend<span class="brand-accent"> Solutions</span></span>
+        </div>
+        <p class="footer-tag">Превращаем хаос данных в бизнес-решения.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="mailto:kirboy2013@gmail.com">kirboy2013@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn →</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#cases">Кейсы</a></li>
+          <li><a href="#stack">Технологии</a></li>
+          <li><a href="#team">Команда</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2022–2026 LogiTrend Solutions</span>
+      <span class="disclaimer">
+        Сайт создан в демонстрационных целях как портфолио аналитика данных.
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
